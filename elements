@@ -1,0 +1,4 @@
+{
+  "H": { "name": "Hydrogen", "atomic_number": 1, "symbol": "H" },
+  "He": { "name": "Helium", "atomic_number": 2, "symbol": "He" }
+}
