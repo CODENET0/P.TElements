@@ -1,4 +1,16 @@
 {
-  "H": { "name": "Hydrogen", "atomic_number": 1, "symbol": "H" },
-  "He": { "name": "Helium", "atomic_number": 2, "symbol": "He" }
+  "1": {
+    "name": "Hydrogen",
+    "symbol": "H",
+    "atomic_number": 1,
+    "group": 1,
+    "period": 1,
+    "atomic_weight": 1.008,
+    "melting_point": -259.14,
+    "boiling_point": -252.87,
+    "state_at_room_temp": "Gas",
+    "category": "Nonmetal",
+    "is_radioactive": false,
+    "description": "Hydrogen is the lightest element and highly flammable."
+  }
 }
