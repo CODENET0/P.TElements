@@ -1,0 +1,27 @@
+[
+  { "name": "Sodium", "symbol": "Na⁺", "valence": 1 },
+  { "name": "Potassium", "symbol": "K⁺", "valence": 1 },
+  { "name": "Calcium", "symbol": "Ca²⁺", "valence": 2 },
+  { "name": "Magnesium", "symbol": "Mg²⁺", "valence": 2 },
+  { "name": "Aluminium", "symbol": "Al³⁺", "valence": 3 },
+  { "name": "Iron (II)", "symbol": "Fe²⁺", "valence": 2 },
+  { "name": "Iron (III)", "symbol": "Fe³⁺", "valence": 3 },
+  { "name": "Copper (I)", "symbol": "Cu⁺", "valence": 1 },
+  { "name": "Copper (II)", "symbol": "Cu²⁺", "valence": 2 },
+  { "name": "Zinc", "symbol": "Zn²⁺", "valence": 2 },
+
+  { "name": "Chloride", "symbol": "Cl⁻", "valence": -1 },
+  { "name": "Bromide", "symbol": "Br⁻", "valence": -1 },
+  { "name": "Iodide", "symbol": "I⁻", "valence": -1 },
+  { "name": "Oxide", "symbol": "O²⁻", "valence": -2 },
+  { "name": "Hydroxide", "symbol": "OH⁻", "valence": -1 },
+  { "name": "Sulfide", "symbol": "S²⁻", "valence": -2 },
+  { "name": "Nitrate", "symbol": "NO₃⁻", "valence": -1 },
+  { "name": "Nitrite", "symbol": "NO₂⁻", "valence": -1 },
+  { "name": "Sulfate", "symbol": "SO₄²⁻", "valence": -2 },
+  { "name": "Carbonate", "symbol": "CO₃²⁻", "valence": -2 },
+  { "name": "Phosphate", "symbol": "PO₄³⁻", "valence": -3 },
+  { "name": "Acetate", "symbol": "CH₃COO⁻", "valence": -1 },
+  { "name": "Bicarbonate", "symbol": "HCO₃⁻", "valence": -1 },
+  { "name": "Ammonium", "symbol": "NH₄⁺", "valence": 1 }
+]
